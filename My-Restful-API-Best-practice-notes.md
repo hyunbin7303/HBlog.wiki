@@ -8,6 +8,10 @@ https://developers.aprimo.com/marketing-operations/rest-api/rate-limits/
 
 https://developer.box.com/reference/get-files-id-comments/
 
+* How to use Patch Verb properly
+https://documentation.aucerna.app/planningspace/16.5/API/SP0/Web-API/PlanningSpace-Web-API-Guide-165/Content/Web%20API/Using%20PATCH%20requests.htm
+
+
 ## Performance improvement
 
 1. Pagination
@@ -15,6 +19,9 @@ https://developer.box.com/reference/get-files-id-comments/
 3. Caching
 4. Payload Compression
 5. Connection Pools
+
+
+
 
 
 

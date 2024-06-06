@@ -2,14 +2,24 @@
 
 https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/
 
-https://docs.stripe.com/api/products/object
+### Reallife API Examples 
+* https://docs.stripe.com/api/products/object
+* https://developer.box.com/reference/get-files-id-comments/
 
-https://developers.aprimo.com/marketing-operations/rest-api/rate-limits/
+https://phauer.com/2015/restful-api-design-best-practices/#keep-business-logic-on-the-server-side
 
-https://developer.box.com/reference/get-files-id-comments/
+### How to use Patch Verb properly
+* https://documentation.aucerna.app/planningspace/16.5/API/SP0/Web-API/PlanningSpace-Web-API-Guide-165/Content/Web%20API/Using%20PATCH%20requests.htm
 
-* How to use Patch Verb properly
-https://documentation.aucerna.app/planningspace/16.5/API/SP0/Web-API/PlanningSpace-Web-API-Guide-165/Content/Web%20API/Using%20PATCH%20requests.htm
+* https://stackoverflow.com/questions/55264780/custom-update-actions-in-restful-services
+
+* https://stackoverflow.com/questions/28459418/use-of-put-vs-patch-methods-in-rest-api-real-life-scenarios
+
+### Rate limiting
+
+* https://developers.aprimo.com/marketing-operations/rest-api/rate-limits/
+
+
 
 
 ## Performance improvement

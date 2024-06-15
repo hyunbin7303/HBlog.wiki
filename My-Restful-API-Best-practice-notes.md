@@ -4,7 +4,10 @@ https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/
 
 ### Reallife API Examples 
 * https://docs.stripe.com/api/products/object
-* https://developer.box.com/reference/get-files-id-comments/
+* https://developer.box.com/reference/
+* https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issues/#api-group-issues
+* https://developer.spotify.com/documentation/web-api
+
 
 https://phauer.com/2015/restful-api-design-best-practices/#keep-business-logic-on-the-server-side
 

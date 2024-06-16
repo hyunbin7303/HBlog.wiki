@@ -10,7 +10,7 @@
 * https://blazorschool.com/
 
 # Good tactics for development
-
+* https://www.codementor.io/@juliandambrosio/how-to-use-expression-trees-to-build-dynamic-queries-c-xyk1l2l82
 * IAM policy simulator 
 * https://bsavindu1998.medium.com/using-a-custom-pagelist-class-for-generic-pagination-in-net-core-2403a14c0c15
 * https://henriquesd.medium.com/pagination-in-a-net-web-api-with-ef-core-2e6cb032afb7

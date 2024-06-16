@@ -5,4 +5,5 @@
 * https://github.com/marinasundstrom/YourBrand
 * https://github.com/dotnet-presentations/blazor-workshop
 * https://github.com/RikamPalkar/Blazor-Simplified
+* https://github.com/ADefWebserver/Blazor-Blogs
 

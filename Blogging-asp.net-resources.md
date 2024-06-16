@@ -3,5 +3,6 @@
 * https://github.com/linkdotnet/Blog
 * https://github.com/CoderFoundry/BlazorMovieLive
 * https://github.com/marinasundstrom/YourBrand
-
+* https://github.com/dotnet-presentations/blazor-workshop
+* https://github.com/RikamPalkar/Blazor-Simplified
 

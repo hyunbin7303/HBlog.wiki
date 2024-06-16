@@ -7,6 +7,7 @@
 * https://github.com/RikamPalkar/Blazor-Simplified
 * https://github.com/ADefWebserver/Blazor-Blogs
 * https://blazor-university.com/templating-components-with-renderfragements/
+* https://blazorschool.com/
 
 # Good tactics for development
 

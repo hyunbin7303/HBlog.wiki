@@ -19,3 +19,6 @@
 
 # shader / 3D
 * https://www.shadertoy.com/
+
+# cybersecurity
+* https://0xrick.github.io/

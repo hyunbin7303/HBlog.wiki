@@ -8,8 +8,15 @@ https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/
 * https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issues/#api-group-issues
 * https://developer.spotify.com/documentation/web-api
 * https://docs.oracle.com/en/cloud/paas/content-cloud/rest-api-users-groups/rest-endpoints.html
+* https://phauer.com/2015/restful-api-design-best-practices/#keep-business-logic-on-the-server-side
+* https://support.intershop.com/kb/index.php
 
-https://phauer.com/2015/restful-api-design-best-practices/#keep-business-logic-on-the-server-side
+#### Set status of the Task.
+https://www.zoho.com/mail/help/api/put-change-task-reminder.html
+https://learn.microsoft.com/en-us/rest/api/batchservice/task/update?tabs=HTTP
+https://my.axerosolutions.com/spaces/5/communifire-documentation/wiki/view/595/rest-api-get-content-list
+https://forum.asana.com/t/updating-task-status-value-automatically-using-api/173738
+
 
 ### How to use Patch Verb properly
 * https://documentation.aucerna.app/planningspace/16.5/API/SP0/Web-API/PlanningSpace-Web-API-Guide-165/Content/Web%20API/Using%20PATCH%20requests.htm

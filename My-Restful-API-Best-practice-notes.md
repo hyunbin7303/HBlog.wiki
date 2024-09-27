@@ -6,6 +6,7 @@ https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/
 * https://docs.stripe.com/api/products/object
 * https://developer.box.com/reference/
 * https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issues/#api-group-issues
+* https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-groups/#api-rest-api-3-group-user-post
 * https://developer.spotify.com/documentation/web-api
 * https://docs.oracle.com/en/cloud/paas/content-cloud/rest-api-users-groups/rest-endpoints.html
 * https://phauer.com/2015/restful-api-design-best-practices/#keep-business-logic-on-the-server-side

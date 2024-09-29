@@ -13,10 +13,13 @@ https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/
 * https://support.intershop.com/kb/index.php
 
 #### Set status of the Task.
-https://www.zoho.com/mail/help/api/put-change-task-reminder.html
-https://learn.microsoft.com/en-us/rest/api/batchservice/task/update?tabs=HTTP
-https://my.axerosolutions.com/spaces/5/communifire-documentation/wiki/view/595/rest-api-get-content-list
-https://forum.asana.com/t/updating-task-status-value-automatically-using-api/173738
+* https://www.zoho.com/mail/help/api/put-change-task-reminder.html
+* https://learn.microsoft.com/en-us/rest/api/batchservice/task/update?tabs=HTTP
+* https://my.axerosolutions.com/spaces/5/communifire-documentation/wiki/view/595/rest-api-get-content-list
+* https://forum.asana.com/t/updating-task-status-value-automatically-using-api/173738
+
+### Pagination/filtering/sorting
+* https://www.atatus.com/blog/rest-api-design-filtering-sorting-and-pagination/#:~:text=Optimize%20REST%20API%20design%20with%20filtering,%20sorting,%20and
 
 
 ### How to use Patch Verb properly
